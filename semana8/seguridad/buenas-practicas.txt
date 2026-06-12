@@ -1,0 +1,4 @@
+•	Usa contraseñas únicas y largas: Evita usar la misma contraseña en todos lados o combinaciones obvias (como nombres o fechas). 
+•	  Activa la Autenticación de Dos Factores (2FA): Esta medida te añade una barrera extra. 
+•	 Actualiza tus aplicaciones y software: Las actualizaciones periódicas corrigen las fallas de seguridad conocidas por los ciberdelincuentes
+

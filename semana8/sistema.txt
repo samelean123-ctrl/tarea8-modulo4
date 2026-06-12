@@ -1,0 +1,18 @@
+1.	Qué información muestra cada comando.
+Uname -a: muestra toda la información del sistema operativo y del equipo de una sola vez.
+¿Qué información muestra?
+•	Linux → Nombre del sistema operativo. 
+•	servidor → Nombre del equipo (hostname). 
+•	6.8.0-31-generic → Versión del kernel. 
+•	#31-Ubuntu SMP → Información de compilación del kernel. 
+•	x86_64 → Arquitectura del procesador (64 bits). 
+•	GNU/Linux → Tipo de sistema operativo.
+Whaomi: muestra el nombre del usuario que está utilizando actualmente la sesión del sistema.
+¿Para qué sirve?
+•	Verificar con qué usuario estás trabajando. 
+•	Confirmar si tienes permisos de administrador o de otro usuario. 
+•	Comprobar la identidad del usuario en scripts y servidores.
+2.	Por qué es útil conocer información del sistema cuando se administra un servidor?
+porque nos permite identificar las características y el estado del equipo. Datos como la versión del sistema operativo, el kernel, la arquitectura del procesador y el usuario activo ayudan a verificar que el servidor funcione correctamente. 
+Además, esta información facilita la instalación de software compatible, la detección de errores, la solución de problemas y la aplicación de actualizaciones de seguridad.  Permitiendo monitorear los recursos disponibles y garantizar un mejor rendimiento del servidor. conocer la información del sistema ayuda a mantener un entorno seguro, estable y eficiente.
+

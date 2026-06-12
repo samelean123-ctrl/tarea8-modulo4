@@ -1,0 +1,6 @@
+•	Utilizar contraseñas seguras 
+•	Implementar autenticación de dos factores (2FA). 
+•	Mantener el sistema actualizado. 
+•	Controlar los permisos de acceso 
+•	Proteger la información personal
+
